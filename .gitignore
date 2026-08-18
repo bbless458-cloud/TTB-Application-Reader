@@ -1,0 +1,21 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+*.log
+app-startup.log
+
+# Extracted label images (regenerated from PDFs)
+label_matcher/.cache/
+
+# Optional: ignore large local image exports (PDFs in test_images/ are kept for submission)
+*.jpg
+*.jpeg
+*.png
+*.webp

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "label-matcher"
+version = "1.0.0"
+description = "Local TTB PDF application reviewer — parse COLA, verify label artwork, Gradio UI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "easyocr>=1.7.0",
+    "opencv-python-headless>=4.8.0",
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+    "gradio>=4.44.0",
+    "pandas>=2.0.0",
+    "typer>=0.12.0",
+    "rich>=13.0.0",
+    "pymupdf>=1.24.0",
+]
+
+[project.scripts]
+label-match = "label_matcher.cli:app"
+label-match-ui = "label_matcher.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["label_matcher*"]
