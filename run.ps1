@@ -1,4 +1,3 @@
-#!/usr/bin/env pwsh
 # Start the TTB Label Application Reviewer web UI.
 #
 # First-time setup:  .\setup.ps1
@@ -13,7 +12,9 @@ param(
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
-if (-not (Test-Path ".\.venv\Scripts\python.exe")) {
+$venvPython = Join-Path $PSScriptRoot ".venv\Scripts\python.exe"
+
+if (-not (Test-Path $venvPython)) {
     Write-Host "Virtual environment not found. Running setup..."
     & "$PSScriptRoot\setup.ps1"
 }
@@ -33,4 +34,4 @@ if ($Share) {
 Write-Host "Open http://127.0.0.1:$Port after OCR models finish loading."
 Write-Host ""
 
-.\.venv\Scripts\python.exe -m label_matcher.app
+& $venvPython -m label_matcher.app

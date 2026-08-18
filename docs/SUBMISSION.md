@@ -48,9 +48,11 @@ All processing runs **locally** using EasyOCR and rule-based matching — no clo
 **Windows:**
 
 ```powershell
-cd label-matcher
+cd TTB-Application-Reader
 .\setup.ps1
 ```
+
+Or double-click **`setup.bat`** if PowerShell blocks scripts.
 
 **macOS / Linux:**
 

@@ -47,22 +47,20 @@ Compare fields declared on **TTB Form 5100.31** against label artwork embedded i
 
 ### 1. Setup (one time)
 
-**Windows (PowerShell):**
+**Windows (PowerShell or Command Prompt):**
 
 ```powershell
-git clone <repository-url> label-matcher
-cd label-matcher
+cd TTB-Application-Reader
 .\setup.ps1
 ```
 
-**macOS / Linux:**
+Or double-click **`setup.bat`**, or from Command Prompt:
 
-```bash
-git clone <repository-url> label-matcher
-cd label-matcher
-chmod +x setup.sh run.sh
-./setup.sh
+```cmd
+setup.bat
 ```
+
+> **Note:** Use Windows PowerShell or Command Prompt. The scripts work with the built-in Windows PowerShell 5.1 (you do not need PowerShell 7). If you see a script execution policy error, use `setup.bat` instead.
 
 ### 2. Start the web UI
 
@@ -71,6 +69,8 @@ chmod +x setup.sh run.sh
 ```powershell
 .\run.ps1
 ```
+
+Or double-click **`run.bat`**.
 
 **macOS / Linux:**
 
