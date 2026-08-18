@@ -101,19 +101,13 @@ python scripts/benchmark.py --verbose
 
 ## Submit on GitHub
 
+**Repository:** https://github.com/bbless458-cloud/TTB-Application-Reader
+
 After pushing, include this URL in your assignment:
 
 ```
-https://github.com/YOUR_USERNAME/YOUR_REPO
+https://github.com/bbless458-cloud/TTB-Application-Reader
 ```
-
-**One-time push (after creating an empty GitHub repo):**
-
-```powershell
-.\scripts\push-to-github.ps1 -RepoUrl "https://github.com/YOUR_USERNAME/YOUR_REPO.git"
-```
-
-Requires [Git for Windows](https://git-scm.com/download/win). GitHub will prompt for sign-in (browser or personal access token).
 
 ---
 
