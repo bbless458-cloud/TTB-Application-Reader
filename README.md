@@ -203,6 +203,7 @@ Copy [`.env.example`](.env.example) to `.env` or set environment variables:
 
 ## Documentation
 
+- [`docs/APPROACH.md`](docs/APPROACH.md) — project approach and development steps
 - [`docs/SUBMISSION.md`](docs/SUBMISSION.md) — assignment deliverables and submission checklist
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — pipeline design and module responsibilities
 

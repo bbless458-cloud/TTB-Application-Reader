@@ -29,7 +29,7 @@ All processing runs **locally** using EasyOCR and rule-based matching — no clo
 | CLI | `label_matcher/cli.py` | `label-match review` and `label-match batch` |
 | Setup scripts | `setup.ps1`, `setup.sh` | One-time virtualenv + dependency install |
 | Run scripts | `run.ps1`, `run.sh` | Start the web UI |
-| Documentation | `README.md`, `docs/` | Setup, usage, architecture |
+| Documentation | `README.md`, `docs/` | Setup, usage, architecture, project approach |
 | Sample PDFs | `test_images/` | Six evaluation TTB application PDFs |
 | Benchmark | `scripts/benchmark.py` | Automated sample test runner |
 
@@ -141,6 +141,12 @@ label-matcher/
 ```
 
 **Do not include:** `.venv/`, `__pycache__/`, `.env`, `*.egg-info/`
+
+---
+
+## Project approach
+
+See [`docs/APPROACH.md`](APPROACH.md) for a narrative outline of the development process, test strategy, and design decisions.
 
 ---
 
