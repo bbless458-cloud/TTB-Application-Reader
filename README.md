@@ -1,3 +1,3 @@
 # TTB Label Application Reviewer
 
-Setup, usage, and documentation: **[docs/README.md](docs/README.md)**
+Setup, usage, and documentation: **[readme/approach/README.md](readme/approach/README.md)**

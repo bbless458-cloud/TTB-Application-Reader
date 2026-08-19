@@ -29,7 +29,7 @@ All processing runs **locally** using EasyOCR and rule-based matching — no clo
 | CLI | `label_matcher/cli.py` | `label-match review` and `label-match batch` |
 | Setup scripts | `setup.ps1`, `setup.sh` | One-time virtualenv + dependency install |
 | Run scripts | `run.ps1`, `run.sh` | Start the web UI |
-| Documentation | `docs/README.md`, `docs/` | Setup, usage, project approach |
+| Documentation | `readme/approach/` | Setup, usage, project approach |
 | Sample PDFs | `test_images/` | Six evaluation TTB application PDFs |
 | Benchmark | `scripts/benchmark.py` | Automated sample test runner |
 
@@ -57,7 +57,7 @@ Or double-click **`setup.bat`** if PowerShell blocks scripts.
 **macOS / Linux:**
 
 ```bash
-cd label-matcher
+cd TTB-Application-Reader
 chmod +x setup.sh run.sh
 ./setup.sh
 ```
@@ -128,10 +128,11 @@ Zip the project **excluding** the virtual environment:
 TTB-Application-Reader/
 ├── label_matcher/
 ├── scripts/
-├── docs/
-│   ├── README.md
-│   ├── SUBMISSION.md
-│   └── APPROACH.md
+├── readme/
+│   └── approach/
+│       ├── README.md
+│       ├── SUBMISSION.md
+│       └── APPROACH.md
 ├── samples/
 ├── test_images/
 ├── requirements.txt
@@ -147,7 +148,7 @@ TTB-Application-Reader/
 
 ## Project approach
 
-See [`docs/APPROACH.md`](APPROACH.md) for a narrative outline of the development process, test strategy, and design decisions.
+See [`APPROACH.md`](APPROACH.md) for a brief outline of the development process.
 
 ---
 

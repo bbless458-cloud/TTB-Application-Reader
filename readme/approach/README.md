@@ -94,10 +94,11 @@ Open **http://127.0.0.1:7860** in your browser.
 
 ```
 TTB-Application-Reader/
-├── docs/
-│   ├── README.md             This file
-│   ├── SUBMISSION.md         Assignment submission overview
-│   └── APPROACH.md           Project approach
+├── readme/
+│   └── approach/
+│       ├── README.md         This file
+│       ├── SUBMISSION.md     Assignment submission overview
+│       └── APPROACH.md       Project approach
 ├── requirements.txt          Pip dependencies
 ├── pyproject.toml            Package metadata and entry points
 ├── setup.ps1 / setup.sh      One-time environment setup
@@ -146,7 +147,7 @@ python scripts/benchmark.py --verbose
 
 Bundled evaluation PDFs live in **`test_images/`**. Additional demos can be placed in **`samples/`**. All `.pdf` files in those folders appear in the UI **Sample PDFs** dropdown after restart.
 
-See [`../test_images/README.md`](../test_images/README.md) for a description of each bundled sample.
+See [`../../test_images/README.md`](../../test_images/README.md) for a description of each bundled sample.
 
 ---
 
@@ -172,7 +173,7 @@ Expected behavior on the bundled set:
 
 ## Configuration
 
-Copy [`.env.example`](../.env.example) to `.env` or set environment variables:
+Copy [`.env.example`](../../.env.example) to `.env` or set environment variables:
 
 | Variable | Default | Description |
 |----------|---------|-------------|
@@ -192,4 +193,4 @@ Copy [`.env.example`](../.env.example) to `.env` or set environment variables:
 
 ## License
 
-MIT License — see [LICENSE](../LICENSE).
+MIT License — see [LICENSE](../../LICENSE).

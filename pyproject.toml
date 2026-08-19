@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "label-matcher"
 version = "1.0.0"
 description = "Local TTB PDF application reviewer — parse COLA, verify label artwork, Gradio UI"
-readme = "docs/README.md"
+readme = "readme/approach/README.md"
 requires-python = ">=3.10"
 dependencies = [
     "easyocr>=1.7.0",
