@@ -29,7 +29,7 @@ All processing runs **locally** using EasyOCR and rule-based matching — no clo
 | CLI | `label_matcher/cli.py` | `label-match review` and `label-match batch` |
 | Setup scripts | `setup.ps1`, `setup.sh` | One-time virtualenv + dependency install |
 | Run scripts | `run.ps1`, `run.sh` | Start the web UI |
-| Documentation | `README.md`, `docs/` | Setup, usage, architecture, project approach |
+| Documentation | `docs/README.md`, `docs/` | Setup, usage, project approach |
 | Sample PDFs | `test_images/` | Six evaluation TTB application PDFs |
 | Benchmark | `scripts/benchmark.py` | Automated sample test runner |
 
@@ -119,20 +119,21 @@ https://github.com/bbless458-cloud/TTB-Application-Reader
 - [x] Command-line interface
 - [x] Bundled sample PDFs for demonstration
 - [x] Benchmark script for reproducible testing
-- [x] Architecture documentation
 
 ### Packaging for upload
 
 Zip the project **excluding** the virtual environment:
 
 ```
-label-matcher/
+TTB-Application-Reader/
 ├── label_matcher/
 ├── scripts/
 ├── docs/
+│   ├── README.md
+│   ├── SUBMISSION.md
+│   └── APPROACH.md
 ├── samples/
 ├── test_images/
-├── README.md
 ├── requirements.txt
 ├── pyproject.toml
 ├── setup.ps1 / setup.sh
